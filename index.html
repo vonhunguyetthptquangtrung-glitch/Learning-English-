@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>English Quest Stars</title>
+<meta name="description" content="English practice for Primary (A2) and Secondary (B1) students: listening, reading, writing and speaking.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='85'>🌟</text></svg>">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&family=Nunito:wght@400;600;700;800&display=swap">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<header>
+  <div class="wrap top">
+    <a class="logo" href="#home"><span aria-hidden="true">🌟</span> English Quest <b>Stars</b></a>
+    <div class="levels" role="group" aria-label="Choose your level">
+      <button type="button" data-level="a2">🧸 Primary A2</button><button type="button" data-level="b1">🎓 Secondary B1</button>
+    </div>
+    <div class="score"><span id="starcount">⭐ 0</span><div class="headtrack"><i id="headbar"></i></div><small id="headlabel"></small></div>
+  </div>
+  <nav class="wrap" aria-label="Sections">
+    <a data-nav="home" href="#home">🏠 Home</a>
+    <a data-nav="listening" href="#a2-w1-listening">🎧 Listening</a>
+    <a data-nav="reading" href="#a2-w1-reading">📚 Reading</a>
+    <a data-nav="writing" href="#a2-w1-writing">✏️ Writing</a>
+    <a data-nav="speaking" href="#a2-w1-speaking">🎤 Speaking</a>
+    <a data-nav="progress" href="#progress">📊 Progress</a>
+  </nav>
+</header>
+<main class="wrap" id="view"><p>Loading your lessons…</p></main>
+<footer class="wrap">Smart feedback is automatic. AI Coach feedback comes from an AI system, not a person, and can be wrong. Never share your address, phone number or other private details. Young pupils: ask a grown-up before you use the microphone or AI Coach. AI Coach work is sent to an AI service, and speech recognition may send audio to your browser maker.</footer>
+<div id="toast" role="status" aria-live="polite"></div>
+<script src="js/config.js"></script>
+<script src="js/store.js"></script>
+<script src="js/art.js"></script>
+<script src="js/speech.js"></script>
+<script src="js/evaluate.js"></script>
+<script src="js/ai.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
